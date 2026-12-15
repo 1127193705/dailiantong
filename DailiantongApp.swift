@@ -1,6 +1,7 @@
 import SwiftUI
 import WebKit
 import UIKit
+import UniformTypeIdentifiers
 
 @main
 struct DailiantongApp: App {
